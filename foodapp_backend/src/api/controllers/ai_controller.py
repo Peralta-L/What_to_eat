@@ -24,6 +24,7 @@ def _decode_json_value(value):
     return value
 
 
+
 def _recipe_signature(content: dict) -> tuple:
     """Stable identity for the same dish, independent of generated wording."""
     title = " ".join(str(content.get("title", "")).casefold().split())
